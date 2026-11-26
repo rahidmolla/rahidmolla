@@ -6,7 +6,7 @@
 I build web applications, explore intelligent systems, and turn ideas into practical projects.
     
 - Full-stack development with React, Node.js, Express, and MongoDB
-- Building responsive interfaces and REST APIs
+- Building responsive interfaces and REST APIs 
 - Exploring Machine Learning, Generative AI, and AI-powered applications
 - Strengthening C++ and Data Structures & Algorithms
 - Computer Science student at Narula Institute of Technology
