@@ -11,7 +11,7 @@ I build web applications, explore intelligent systems, and turn ideas into pract
 - Strengthening C++ and Data Structures & Algorithms
 - Computer Science student at Narula Institute of Technology
  
----
+--- 
 
 ## 💻 Technical Skills
 
