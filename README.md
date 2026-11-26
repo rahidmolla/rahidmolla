@@ -1,7 +1,7 @@
 
 # Hey, I'm Rahid Molla 👋
 
-### Full-Stack Developer | AI/ML Enthusiast | CSE AIML Student
+### Full-Stack Developer | AI/ML Enthusiast
 
 I build web applications, explore intelligent systems, and turn ideas into practical projects.
 
