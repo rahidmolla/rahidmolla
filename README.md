@@ -64,12 +64,6 @@ A weather application project focused on forecast information and the integratio
 
 **Stack:** JavaScript, React, APIs
 
-### Rock Paper Scissors
-
-A browser-based game built to practise JavaScript fundamentals, game logic, and DOM manipulation.
-
-**Stack:** HTML, CSS, JavaScript
-
 ---
 
 ## 📊 GitHub Analytics
