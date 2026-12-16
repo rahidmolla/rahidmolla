@@ -73,7 +73,7 @@ A weather application project focused on forecast information and the integratio
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahidmolla&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
-
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rahidmolla&theme=tokyonight&hide_border=true)
 ## 🎯 Currently Focused On
 
 - Building stronger full-stack development skills
