@@ -1,17 +1,8 @@
   
 # Hey, I'm Rahid Molla 👋
 
-### Full-Stack Developer | AI/ML Enthusiast
-
-I build web applications, explore intelligent systems, and turn ideas into practical projects.
-    
-- Full-stack development with React, Node.js, Express, and MongoDB
-- Building responsive interfaces and REST APIs 
-- Exploring Machine Learning, Generative AI, and AI-powered applications
-- Strengthening C++ and Data Structures & Algorithms
-- Computer Science student at Narula Institute of Technology
- 
---- 
+I build end to end and owns the outcome, from problem to production across retrieval, evals, backend, and UI.
+I measure instead of assume, test until things break, and iterate until the results hold up.
 
 ## 💻 Technical Skills
 
