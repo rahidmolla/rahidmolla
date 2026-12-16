@@ -65,29 +65,11 @@ I build web applications, explore intelligent systems, and turn ideas into pract
 
 ---
 
-## 🚀 Featured Projects
 
-### AapkiRide — Ride Booking Application
-
-A ride-hailing application project focused on user and captain experiences, ride requests, and application workflows.
-
-**Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB
-
-### WeatherGPT — Weather Application
-
-A weather application project focused on forecast information and the integration of weather APIs, with scope for AI-powered features.
-
-**Stack:** JavaScript, React, APIs
-
----
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahidmolla&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahidmolla&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rahidmolla&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahidmolla&show_icons=true&theme=tokyonight&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahidmolla&layout=compact&theme=tokyonight&hide_border=true) ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rahidmolla&theme=tokyonight&hide_border=true)
 ---
 ## 🎯 Currently Focused On
 
