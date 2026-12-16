@@ -2,6 +2,7 @@
 # Hey, I'm Rahid Molla 👋
 
 I build end to end and owns the outcome, from problem to production across retrieval, evals, backend, and UI.
+<br>
 I measure instead of assume, test until things break, and iterate until the results hold up.
 
 ## 💻 Technical Skills
